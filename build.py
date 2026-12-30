@@ -10,6 +10,8 @@ COLS = [("Snow", "park-city", "Park City"), ("Beach", "san-diego", "San Diego"),
 TABLE = [
  ("House and flights for ten", ["$14,500", "$8,800", "$12,300"]),
  ("House", ["6 bedrooms, 2.5 baths", "6 bedrooms, 5.5 baths", "6 bedrooms, 4 baths"]),
+ ("Total with the upgraded house", ["$22,900", "$17,800", "$17,100"]),
+ ("Upgraded house", ["6 bedrooms, 6.5 baths", "7 bedrooms, 9 baths", "7 bedrooms, 7 baths"]),
  ("From Norfolk, one stop", ["7¼ hours", "8½ hours", "12 hours"]),
  ("Rental car", ["Not needed", "Not needed", "Not needed"]),
  ("Average high and low", ["31° and 14°", "65° and 48°", "60° and 44°"]),
@@ -17,7 +19,8 @@ TABLE = [
 # id, kind, name, line, hero, alt, facts, days, photos, watch
 PICKS = [
  ("park-city", "Snow", "Park City, Utah", "An old mining town with a ski lift off Main Street.", "pc_hero", "Park City at dusk with lit ski runs", [
-  ("House", a("Old Town house", AIR.format("1006612548097962631")) + ", hot tub, 4 short blocks to the slopes, $10,478"),
+  ("House", a("Old Town house", AIR.format("1006612548097962631")) + ", hot tub, 4 short blocks to the slopes, $10,478. Free to cancel for 24 hours, partial refund before February 13."),
+  ("Upgrade", a("Larger Old Town house", AIR.format("40494052")) + ", 6 bedrooms, 6.5 baths, hot tub, steam showers, near the top of Main Street, $18,939. No refund after 24 hours."),
   ("Flights", fly("Norfolk", "ORF", "SLC", 20) + " $419, " + fly("Richmond", "RIC", "SLC", 20) + " $381, " + fly("Austin", "AUS", "SLC", 20) + " $297 nonstop"),
   ("Around", "35 to 45 minutes from the Salt Lake City airport. Walk or take the bus in town, and book a van for Midway."),
   ("Skiing", a("$209 a day", "https://www.parkcitymountain.com/plan-your-trip/lift-access/tickets.aspx") + " for adults, if bought by January 26"),
@@ -34,6 +37,7 @@ PICKS = [
   "2.5 baths for ten people. The town is at about 7,000 feet. Lift tickets are extra."),
  ("san-diego", "Beach", "San Diego, California", "A three-story house in Mission Beach, steps from the sand.", "sd_hero", "The Mission Beach boardwalk", [
   ("House", a("Beach house", AIR.format("840637606444024898")) + ", roof terrace, patio with a grill, bunk room for the kids, $5,875. Free to cancel before January 21."),
+  ("Upgrade", a("Oceanfront house", AIR.format("595018955664047009")) + " on the boardwalk, 7 bedrooms, 9 baths, rooftop hot tub, 10 minutes on foot from Belmont Park, $14,864. Free to cancel before February 15. The top floor is reached by an outdoor staircase."),
   ("Flights", fly("Norfolk", "ORF", "SAN", 20) + " $279, " + fly("Richmond", "RIC", "SAN", 20) + " $381, " + fly("Austin", "AUS", "SAN", 20) + " $175 nonstop"),
   ("Around", "7 miles from the airport. The beach, boardwalk and Belmont Park are on foot. Take rides to everything else."),
   ("Water", a("Surf lessons", "https://www.sandiegosurfingschool.com/pages/surf-lesson/") + ", $98 for 90 minutes. The ocean is about 60°, so wetsuits."),
@@ -50,6 +54,8 @@ PICKS = [
   "A strong El Niño this winter makes rain more likely. In past El Niño years, about 3 of the 9 days were wet. The house is under the airport flight path."),
  ("sitges", "Culture", "Sitges and Barcelona, Spain", "An Old Town house in a seaside town, with Barcelona up the coast.", "sg_hero", "Sitges and its church above the beach", [
   ("House", a("Casa 1801", AIR.format("1499136743861464874")) + ", a historic townhouse with a roof terrace and patio, 5 minutes on foot from the beach, $3,706. Free to cancel before January 21."),
+  ("Upgrade", a("Villa de los Leones", AIR.format("52259115")) + ", a 1920s villa with a garden and pool, 7 bedrooms, 7 baths, 2 minutes from the beach and about 17 from the Old Town church, $8,497. Free to cancel for 24 hours, partial refund before February 13. The pool has no gate."),
+  ("City", a("Barcelona apartment", AIR.format("23694336")) + " with a view of Gaudí's La Pedrera, 6 bedrooms, 6 baths, elevator, $7,077. Free to cancel before January 21. The listing shows no smoke or carbon monoxide alarm."),
   ("Flights", fly("Norfolk", "ORF", "BCN", 19) + " $854, " + fly("Richmond", "RIC", "BCN", 19) + " $874, " + fly("Austin", "AUS", "BCN", 19) + " $879, all one stop, leaving Friday"),
   ("Around", "35 minutes from the Barcelona airport. The Old Town and beach are on foot. Barcelona is about 40 minutes by train, around $5."),
   ("Tickets", a("Sagrada Família", "https://sagradafamilia.org/en/tickets-individuals") + " $28. " + a("Park Güell", "https://parkguell.barcelona/en/planning-your-visit/prices-and-times") + " $19, ages 7 to 12 $14, 6 and under free. Reserve both."),
