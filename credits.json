@@ -49,29 +49,29 @@
   "lic": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Torry_Pines_Hang_Gliding_cliff_photo_Don_Ramey_Logan.jpg"
  },
- "rm_sistine": {
-  "by": "The original uploader was Snowdog at Italian Wikipedia.",
+ "sg_hero": {
+  "page": "https://commons.wikimedia.org/wiki/File:Beach-Monastery-in-sitges.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "Rubenal26"
+ },
+ "sg_sagrada": {
+  "page": "https://commons.wikimedia.org/wiki/File:Nave_of_Sagrada_Fam%C3%ADlia,_Barcelona,_2023.jpg",
+  "lic": "CC0",
+  "by": "Julian Lupyan"
+ },
+ "sg_guell": {
+  "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_the_entrance_to_the_Park_G%C3%BCell._Barcelona,_Catalonia,_Spain.jpg",
   "lic": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Sistina-interno.jpg"
+  "by": "Mstyslav Chernov"
  },
- "rm_campo": {
-  "by": "Myrabella",
+ "sg_abbey": {
+  "page": "https://commons.wikimedia.org/wiki/File:Abbey_of_Montserrat_02.jpg",
   "lic": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Campo_dei_Fiori.jpg"
+  "by": "Bernard Gagnon"
  },
- "rm_appian": {
-  "by": "Livioandronico2013",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Appian_Way.jpg"
- },
- "rm_hero": {
-  "by": "FeaturedPics",
-  "lic": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
- },
- "rm_pantheon": {
-  "page": "https://commons.wikimedia.org/wiki/File:Pantheon_portico_and_dome,_Rome.jpg",
-  "lic": "CC BY-SA 4.0",
-  "by": "Nhartmannphotos"
+ "sg_town": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sitges,_Spain_-_50070080061.jpg",
+  "lic": "CC BY 2.0",
+  "by": "Mike McBey"
  }
 }

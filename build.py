@@ -6,13 +6,13 @@ URL = "https://bylerent-bot.github.io/picks-2027/"
 AIR = "https://www.airbnb.com/rooms/{}?check_in=2027-02-20&check_out=2027-02-27&adults=8&children=2"
 def a(t, u): return f'<a href="{E(u)}" target="_blank" rel="noopener">{E(t)}</a>'
 def fly(city, o, d, day): return a(city, f"https://www.google.com/travel/flights?q=Flights%20from%20{o}%20to%20{d}%20on%202027-02-{day}%20through%202027-02-27&curr=USD")
-COLS = [("Snow", "park-city", "Park City"), ("Beach", "san-diego", "San Diego"), ("Culture", "rome", "Rome")]
+COLS = [("Snow", "park-city", "Park City"), ("Beach", "san-diego", "San Diego"), ("Culture", "sitges", "Sitges")]
 TABLE = [
- ("House and flights for ten", ["$14,500", "$8,800", "$17,400"]),
- ("House", ["6 bedrooms, 2.5 baths", "6 bedrooms, 5.5 baths", "8 bedrooms, 8 baths"]),
- ("From Norfolk, one stop", ["7¼ hours", "8½ hours", "11½ hours"]),
+ ("House and flights for ten", ["$14,500", "$8,800", "$12,300"]),
+ ("House", ["6 bedrooms, 2.5 baths", "6 bedrooms, 5.5 baths", "6 bedrooms, 4 baths"]),
+ ("From Norfolk, one stop", ["7¼ hours", "8½ hours", "12 hours"]),
  ("Rental car", ["Not needed", "Not needed", "Not needed"]),
- ("Average high and low", ["31° and 14°", "65° and 48°", "59° and 42°"]),
+ ("Average high and low", ["31° and 14°", "65° and 48°", "60° and 44°"]),
 ]
 # id, kind, name, line, hero, alt, facts, days, photos, watch
 PICKS = [
@@ -48,22 +48,22 @@ PICKS = [
   ("Fri", a("USS Midway", "https://www.midway.org/visit/buy-tickets") + " aircraft carrier, $39, ages 4 to 12 $29, 3 and under free"),
  ], [("sd_park", "Belmont Park", "https://www.belmontpark.com/"), ("sd_zoo", "San Diego Zoo", "https://zoo.sandiegozoo.org/"), ("sd_midway", "USS Midway", "https://www.midway.org/"), ("sd_cliff", "Torrey Pines", "https://www.flytorrey.com/tandem-flights/")],
   "A strong El Niño this winter makes rain more likely. In past El Niño years, about 3 of the 9 days were wet. The house is under the airport flight path."),
- ("rome", "Culture", "Rome, Italy", "A private palazzo in the middle of the old city.", "rm_hero", "The Colosseum", [
-  ("House", a("Margana Palace", AIR.format("21003756")) + ", two connected apartments, terrace, sauna, hot tub, $8,719. No refund after the first 24 hours."),
-  ("Flights", fly("Norfolk", "ORF", "FCO", 19) + " $871, " + fly("Richmond", "RIC", "FCO", 19) + " $871, " + fly("Austin", "AUS", "FCO", 19) + " $887, all one stop, leaving Friday"),
-  ("Around", "On foot, with taxis for the longer trips. A 32-minute " + a("train", "https://www.adr.it/en/web/aeroporti-di-roma-en/pax-fco-train") + " runs from the airport to the main station."),
-  ("Tickets", a("Colosseum and Forum", "https://colosseo.it/en/opening-times-and-tickets/") + " about $19, under 18 free. " + a("Vatican Museums", "https://tickets.museivaticani.va") + " about $29, under 7 free. Reserve both."),
-  ("Kids", a("The zoo in Villa Borghese", "https://www.bioparco.it/en/tickets/") + ", $20, kids $15, and gladiator school from age 6"),
+ ("sitges", "Culture", "Sitges and Barcelona, Spain", "An Old Town house in a seaside town, with Barcelona up the coast.", "sg_hero", "Sitges and its church above the beach", [
+  ("House", a("Casa 1801", AIR.format("1499136743861464874")) + ", a historic townhouse with a roof terrace and patio, 5 minutes on foot from the beach, $3,706. Free to cancel before January 21."),
+  ("Flights", fly("Norfolk", "ORF", "BCN", 19) + " $854, " + fly("Richmond", "RIC", "BCN", 19) + " $874, " + fly("Austin", "AUS", "BCN", 19) + " $879, all one stop, leaving Friday"),
+  ("Around", "35 minutes from the Barcelona airport. The Old Town and beach are on foot. Barcelona is about 40 minutes by train, around $5."),
+  ("Tickets", a("Sagrada Família", "https://sagradafamilia.org/en/tickets-individuals") + " $28. " + a("Park Güell", "https://parkguell.barcelona/en/planning-your-visit/prices-and-times") + " $19, ages 7 to 12 $14, 6 and under free. Reserve both."),
+  ("Kids", a("Barcelona Aquarium", "https://www.aquariumbcn.com/en/") + ", $32, ages 5 to 10 $24, ages 3 and 4 $16"),
  ], [
-  ("Sat", "Arrive, walk to the Pantheon, early dinner"),
-  ("Sun", "Bikes on the " + a("Appian Way", "https://www.turismoroma.it/en/hospitality/appian-way-bike-rental-tours")),
-  ("Mon", "Colosseum and Forum"),
-  ("Tue", "Vatican Museums and the Sistine Chapel"),
-  ("Wed", "Train to " + a("Orvieto", "https://www.orvietoviva.com/en/") + ", a hill town about an hour north"),
-  ("Thu", "Zoo and Villa Borghese park, or gladiator school"),
-  ("Fri", "Morning market at Campo de' Fiori, free afternoon, last dinner out"),
- ], [("rm_sistine", "The Sistine Chapel", "https://www.museivaticani.va/content/museivaticani/en.html"), ("rm_pantheon", "The Pantheon", "https://en.wikipedia.org/wiki/Pantheon,_Rome"), ("rm_campo", "Campo de' Fiori", "https://en.wikipedia.org/wiki/Campo_de%27_Fiori"), ("rm_appian", "The Appian Way", "https://www.turismoroma.it/en/hospitality/appian-way-bike-rental-tours")],
-  "The longest flights, and the house can't be canceled for a refund. It has stairs."),
+  ("Sat", "Arrive, lunch on the seafront"),
+  ("Sun", "Old Town, the beach and the " + a("Maricel Palace", "https://museusdesitges.cat/en/schedule")),
+  ("Mon", "Gaudí's Barcelona, the Sagrada Família and Park Güell"),
+  ("Tue", a("Golf by the sea", "https://golfterramar.com/en/rates/") + ", or a free day in town"),
+  ("Wed", a("Montserrat", "https://tickets.montserratvisita.com/en") + ", a mountain monastery with a rack railway and a " + a("boys' choir", "https://www.escolania.cat/en/when-do-we-sing/")),
+  ("Thu", "Barcelona's Gothic Quarter and the aquarium"),
+  ("Fri", a("Codorníu", "https://www.codorniu.com/en/visits/heritage-tour") + " sparkling wine cellars, with a small train through them"),
+ ], [("sg_sagrada", "Sagrada Família", "https://sagradafamilia.org/en/tickets-individuals"), ("sg_guell", "Park Güell", "https://parkguell.barcelona/en/planning-your-visit/prices-and-times"), ("sg_abbey", "Montserrat", "https://tickets.montserratvisita.com/en"), ("sg_town", "Sitges", "https://bylerent-bot.github.io/sitges-2027/")],
+  "Too cold to swim. The trains often run late, so book a van with a driver for Barcelona, Montserrat and the winery. That isn't in the total."),
 ]
 head = "".join(f'<th scope="col"><span>{k}</span><a href="#{i}">{n}</a></th>' for k, i, n in COLS)
 rows = "".join(f'<tr class="k"><th colspan="3" scope="rowgroup">{E(k)}</th></tr><tr>' + "".join(f"<td>{E(x)}</td>" for x in v) + "</tr>" for k, v in TABLE)
@@ -76,7 +76,7 @@ used = [p for x in PICKS for p in [x[4]] + [y[0] for y in x[8]]]
 cred = "".join(f"<li>{a(C[k]['by'], C[k]['page'])}, {E(C[k]['lic'])}</li>" for k in used)
 page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Snow, beach or culture, February 2027</title>
-<meta property="og:title" content="Snow, beach or culture"><meta property="og:description" content="Park City, San Diego or Rome, February 2027"><meta property="og:image" content="{URL}img/share.jpg"><meta property="og:url" content="{URL}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Snow, beach or culture"><meta property="og:description" content="Park City, San Diego or Sitges and Barcelona, February 2027"><meta property="og:image" content="{URL}img/share.jpg"><meta property="og:url" content="{URL}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <style>
 :root{{--ink:#1d2a30;--soft:#586870;--line:#d5dcdf;--red:#94402f;--bg:#f5f7f7}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}}
