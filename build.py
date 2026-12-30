@@ -19,8 +19,8 @@ TABLE = [
 # id, kind, name, line, hero, alt, facts, days, photos, watch
 PICKS = [
  ("park-city", "Snow", "Park City, Utah", "An old mining town with a ski lift off Main Street.", "pc_hero", "Park City at dusk with lit ski runs", [
-  ("House", a("Old Town house", AIR.format("1006612548097962631")) + ", hot tub, 4 short blocks to the slopes, $10,478. Free to cancel for 24 hours, partial refund before February 13."),
-  ("Upgrade", a("Larger Old Town house", AIR.format("40494052")) + ", 6 bedrooms, 6.5 baths, hot tub, steam showers, near the top of Main Street, $18,939. No refund after 24 hours."),
+  ("House", a("Old Town house", AIR.format("1006612548097962631")) + ", hot tub, 4 short blocks to the slopes, $10,478."),
+  ("Upgrade", a("Larger Old Town house", AIR.format("40494052")) + ", 6 bedrooms, 6.5 baths, hot tub, steam showers, near the top of Main Street, $18,939."),
   ("Flights", fly("Norfolk", "ORF", "SLC", 20) + " $419, " + fly("Richmond", "RIC", "SLC", 20) + " $381, " + fly("Austin", "AUS", "SLC", 20) + " $297 nonstop"),
   ("Around", "35 to 45 minutes from the Salt Lake City airport. Walk or take the bus in town, and book a van for Midway."),
   ("Skiing", a("$209 a day", "https://www.parkcitymountain.com/plan-your-trip/lift-access/tickets.aspx") + " for adults, if bought by January 26"),
@@ -36,8 +36,8 @@ PICKS = [
  ], [("pc_ride", "Park City Mountain", "https://www.parkcitymountain.com/"), ("pc_main", "Main Street", "https://www.visitparkcity.com/things-to-do/"), ("pc_uop", "Utah Olympic Park", "https://utaholympiclegacy.org/"), ("pc_midway", "Midway", "https://en.wikipedia.org/wiki/Midway,_Utah")],
   "2.5 baths for ten people. The town is at about 7,000 feet. Lift tickets are extra."),
  ("san-diego", "Beach", "San Diego, California", "A three-story house in Mission Beach, steps from the sand.", "sd_hero", "The Mission Beach boardwalk", [
-  ("House", a("Beach house", AIR.format("840637606444024898")) + ", roof terrace, patio with a grill, bunk room for the kids, $5,875. Free to cancel before January 21."),
-  ("Upgrade", a("Oceanfront house", AIR.format("595018955664047009")) + " on the boardwalk, 7 bedrooms, 9 baths, rooftop hot tub, 10 minutes on foot from Belmont Park, $14,864. Free to cancel before February 15. The top floor is reached by an outdoor staircase."),
+  ("House", a("Beach house", AIR.format("840637606444024898")) + ", roof terrace, patio with a grill, bunk room for the kids, $5,875."),
+  ("Upgrade", a("Oceanfront house", AIR.format("595018955664047009")) + " on the boardwalk, 7 bedrooms, 9 baths, rooftop hot tub, 10 minutes on foot from Belmont Park, $14,864. The top floor is reached by an outdoor staircase."),
   ("Flights", fly("Norfolk", "ORF", "SAN", 20) + " $279, " + fly("Richmond", "RIC", "SAN", 20) + " $381, " + fly("Austin", "AUS", "SAN", 20) + " $175 nonstop"),
   ("Around", "7 miles from the airport. The beach, boardwalk and Belmont Park are on foot. Take rides to everything else."),
   ("Water", a("Surf lessons", "https://www.sandiegosurfingschool.com/pages/surf-lesson/") + ", $98 for 90 minutes. The ocean is about 60°, so wetsuits."),
@@ -53,9 +53,9 @@ PICKS = [
  ], [("sd_park", "Belmont Park", "https://www.belmontpark.com/"), ("sd_zoo", "San Diego Zoo", "https://zoo.sandiegozoo.org/"), ("sd_midway", "USS Midway", "https://www.midway.org/"), ("sd_cliff", "Torrey Pines", "https://www.flytorrey.com/tandem-flights/")],
   "A strong El Niño this winter makes rain more likely. In past El Niño years, about 3 of the 9 days were wet. The house is under the airport flight path."),
  ("sitges", "Culture", "Sitges and Barcelona, Spain", "An Old Town house in a seaside town, with Barcelona up the coast.", "sg_hero", "Sitges and its church above the beach", [
-  ("House", a("Casa 1801", AIR.format("1499136743861464874")) + ", a historic townhouse with a roof terrace and patio, 5 minutes on foot from the beach, $3,706. Free to cancel before January 21."),
-  ("Upgrade", a("Villa de los Leones", AIR.format("52259115")) + ", a 1920s villa with a garden and pool, 7 bedrooms, 7 baths, 2 minutes from the beach and about 17 from the Old Town church, $8,497. Free to cancel for 24 hours, partial refund before February 13. The pool has no gate."),
-  ("City", a("Barcelona apartment", AIR.format("23694336")) + " with a view of Gaudí's La Pedrera, 6 bedrooms, 6 baths, elevator, $7,077. Free to cancel before January 21. The listing shows no smoke or carbon monoxide alarm."),
+  ("House", a("Casa 1801", AIR.format("1499136743861464874")) + ", a historic townhouse with a roof terrace and patio, 5 minutes on foot from the beach, $3,706."),
+  ("Upgrade", a("Villa de los Leones", AIR.format("52259115")) + ", a 1920s villa with a garden and pool, 7 bedrooms, 7 baths, 2 minutes from the beach and about 17 from the Old Town church, $8,497."),
+  ("City", a("Barcelona apartment", AIR.format("23694336")) + " with a view of Gaudí's La Pedrera, 6 bedrooms, 6 baths, elevator, $7,077."),
   ("Flights", fly("Norfolk", "ORF", "BCN", 19) + " $854, " + fly("Richmond", "RIC", "BCN", 19) + " $874, " + fly("Austin", "AUS", "BCN", 19) + " $879, all one stop, leaving Friday"),
   ("Around", "35 minutes from the Barcelona airport. The Old Town and beach are on foot. Barcelona is about 40 minutes by train, around $5."),
   ("Tickets", a("Sagrada Família", "https://sagradafamilia.org/en/tickets-individuals") + " $28. " + a("Park Güell", "https://parkguell.barcelona/en/planning-your-visit/prices-and-times") + " $19, ages 7 to 12 $14, 6 and under free. Reserve both."),
@@ -102,5 +102,6 @@ a:focus-visible{{outline:3px solid var(--ink);outline-offset:3px}}details{{paddi
 <h1>Snow, beach or culture</h1><p>One pick for each, February 19 to 27, 2027. Nothing is booked yet.</p>
 <table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table>
 {secs}<p class="note">Houses and flights checked December 30, 2026. Totals leave out food, local rides, lift tickets and other tickets. Activity prices are the latest found and may change by February.</p>
+<p class="note">Free cancellation: San Diego before January 21, or February 15 for the oceanfront house. Casa 1801 and the Barcelona apartment before January 21. Both Park City houses and the Sitges villa, 24 hours. The Sitges pool and the San Diego hot tub have no gate, and the Barcelona listing shows no smoke or carbon monoxide alarm.</p>
 <details><summary>Photo credits</summary><p>Photos are cropped to fit, and some were taken in warmer months.</p><ul>{cred}</ul></details></main></body></html>'''
 open("index.html", "w").write(page)
