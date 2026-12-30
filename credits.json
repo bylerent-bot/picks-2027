@@ -1,0 +1,77 @@
+{
+ "pc_hero": {
+  "page": "https://commons.wikimedia.org/wiki/File:Park_City_overview.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "PeteysHead"
+ },
+ "pc_ride": {
+  "page": "https://commons.wikimedia.org/wiki/File:Park_City_Ski_Resort_(6856251934).jpg",
+  "lic": "CC BY-SA 2.0",
+  "by": "InSapphoWeTrust from Los Angeles, California, USA"
+ },
+ "pc_main": {
+  "page": "https://commons.wikimedia.org/wiki/File:Main_Street,_Park_City_(6936262288).jpg",
+  "lic": "CC BY-SA 2.0",
+  "by": "InSapphoWeTrust from Los Angeles, California, USA"
+ },
+ "pc_uop": {
+  "page": "https://commons.wikimedia.org/wiki/File:Utah_Olympic_Park_museum.jpg",
+  "lic": "CC BY-SA 2.0",
+  "by": "Doug Kerr from Albany, New York, United States"
+ },
+ "pc_midway": {
+  "page": "https://commons.wikimedia.org/wiki/File:Midway_Town_Hall.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "Wayne Newland"
+ },
+ "sd_hero": {
+  "page": "https://commons.wikimedia.org/wiki/File:Boardwalk_missionbeach.jpg",
+  "lic": "CC BY 2.0",
+  "by": "eyeliam"
+ },
+ "sd_park": {
+  "page": "https://commons.wikimedia.org/wiki/File:Belmontpark_sandiego.jpg",
+  "lic": "CC BY 2.0",
+  "by": "eyeliam"
+ },
+ "sd_zoo": {
+  "by": "Andrewjames954",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:San_Diego_Zoo_Entrance_.jpg"
+ },
+ "sd_midway": {
+  "by": "preserveamerica.gov",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Midway_Museum.jpg"
+ },
+ "sd_cliff": {
+  "by": "Don Ramey Logan",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Torry_Pines_Hang_Gliding_cliff_photo_Don_Ramey_Logan.jpg"
+ },
+ "rm_sistine": {
+  "by": "The original uploader was Snowdog at Italian Wikipedia.",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sistina-interno.jpg"
+ },
+ "rm_campo": {
+  "by": "Myrabella",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Campo_dei_Fiori.jpg"
+ },
+ "rm_appian": {
+  "by": "Livioandronico2013",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Appian_Way.jpg"
+ },
+ "rm_hero": {
+  "by": "FeaturedPics",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+ },
+ "rm_pantheon": {
+  "page": "https://commons.wikimedia.org/wiki/File:Pantheon_portico_and_dome,_Rome.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "Nhartmannphotos"
+ }
+}
