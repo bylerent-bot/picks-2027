@@ -8,10 +8,10 @@ def a(t, u): return f'<a href="{E(u)}" target="_blank" rel="noopener">{E(t)}</a>
 def fly(city, o, d, day): return a(city, f"https://www.google.com/travel/flights?q=Flights%20from%20{o}%20to%20{d}%20on%202027-02-{day}%20through%202027-02-27&curr=USD")
 COLS = [("Snow", "park-city", "Park City"), ("Beach", "san-diego", "San Diego"), ("Culture", "sitges", "Sitges")]
 TABLE = [
- ("House and flights for ten", ["$14,500", "$8,800", "$12,300"]),
- ("House", ["6 bedrooms, 2.5 baths", "6 bedrooms, 5.5 baths", "6 bedrooms, 4 baths"]),
- ("Total with the second house", ["$22,900", "$17,800", "$17,100"]),
- ("Second house", ["6 bedrooms, 6.5 baths", "7 bedrooms, 9 baths", "7 bedrooms, 7 baths"]),
+ ("House and flights for ten", ["$22,900", "$8,800", "$12,300"]),
+ ("House", ["6 bedrooms, 6.5 baths", "6 bedrooms, 5.5 baths", "6 bedrooms, 4 baths"]),
+ ("Total with the second house", ["$14,500", "$17,800", "$17,100"]),
+ ("Second house", ["6 bedrooms, 2.5 baths", "7 bedrooms, 9 baths", "7 bedrooms, 7 baths"]),
  ("From Norfolk, one stop", ["7¼ hours", "8½ hours", "12 hours"]),
  ("Rental car", ["Not needed", "Not needed", "Not needed"]),
  ("Average high and low", ["31° and 14°", "65° and 48°", "60° and 44°"]),
@@ -19,8 +19,8 @@ TABLE = [
 # id, kind, name, line, hero, alt, facts, days, photos, watch
 PICKS = [
  ("park-city", "Snow", "Park City, Utah", "An old mining town with a ski lift off Main Street.", "pc_hero", "Park City at dusk with lit ski runs", [
-  ("House", a("Old Town house", AIR.format("1006612548097962631")) + ", hot tub, 4 short blocks to the slopes, $10,478."),
-  ("Second house", a("Larger Old Town house", AIR.format("40494052")) + ", 6 bedrooms, 6.5 baths, hot tub, steam showers, near the top of Main Street, $18,939."),
+  ("House", a("Old Town house", AIR.format("40494052")) + ", hot tub, steam showers, near the top of Main Street, $18,939."),
+  ("Second house", a("Smaller Old Town house", AIR.format("1006612548097962631")) + ", 6 bedrooms, 2.5 baths, hot tub, 4 short blocks to the slopes, $10,478."),
   ("Flights", fly("Norfolk", "ORF", "SLC", 20) + " $419, " + fly("Richmond", "RIC", "SLC", 20) + " $381, " + fly("Austin", "AUS", "SLC", 20) + " $297 nonstop"),
   ("Around", "35 to 45 minutes from the Salt Lake City airport. Walk or take the bus in town, and book a van for Midway."),
   ("Skiing", a("$209 a day", "https://www.parkcitymountain.com/plan-your-trip/lift-access/tickets.aspx") + " for adults, if bought by January 26"),
@@ -34,7 +34,7 @@ PICKS = [
   ("Thu", "Ski day, then a " + a("sleigh ride and dinner", "https://www.snowedinnsleigh.com/")),
   ("Fri", "Salt Lake City, or one more ski day"),
  ], [("pc_ride", "Park City Mountain", "https://www.parkcitymountain.com/"), ("pc_main", "Main Street", "https://www.visitparkcity.com/things-to-do/"), ("pc_uop", "Utah Olympic Park", "https://utaholympiclegacy.org/"), ("pc_midway", "Midway", "https://en.wikipedia.org/wiki/Midway,_Utah")],
-  "2.5 baths for ten people. The town is at about 7,000 feet. Lift tickets are extra."),
+  "The town is at about 7,000 feet. Lift tickets are extra."),
  ("san-diego", "Beach", "San Diego, California", "A three-story house in Mission Beach, steps from the sand.", "sd_hero", "The Mission Beach boardwalk", [
   ("House", a("Beach house", AIR.format("840637606444024898")) + ", roof terrace, patio with a grill, bunk room for the kids, $5,875."),
   ("Second house", a("Oceanfront house", AIR.format("595018955664047009")) + " on the boardwalk, 7 bedrooms, 9 baths, rooftop hot tub, 10 minutes on foot from Belmont Park, $14,864. The top floor is reached by an outdoor staircase."),
